@@ -1,0 +1,7 @@
+print("Welcome to my Python sum program!")
+num1=input("Enter num1: ")
+num2=input("Enter num2: ")
+sum=int(num1)+int(num2)
+print("The sum is: "+str(sum))
+diff=int(num1)-int(num2)
+print("The difference is: "+str(diff))
